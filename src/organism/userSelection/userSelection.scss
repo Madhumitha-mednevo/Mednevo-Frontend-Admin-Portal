@@ -1,0 +1,50 @@
+.login-Header-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background-color: #e9eaeb;
+    border-radius: 25px;
+    margin: 10px;
+    .login-header-container-wrapper {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      text-align: center;
+      width: 100%;
+  
+      .brand-logo-img {
+        // margin-bottom: 20px;
+  
+        img {
+          width: 150px;
+          height: auto;
+          object-fit: contain;
+        }
+      }
+    }
+  }
+
+.user-selection-container{
+    .user-selection-wrapper {
+        display: flex;
+        justify-content: space-between;
+        flex-direction: column;
+        gap: 20px;
+        max-width: 300px;
+        margin: 0 auto;
+
+        h2{
+            text-align: center;
+            margin-top: 20px;
+            font-weight: 600;
+            font-size: 20px;
+        }
+      
+        .inline-service-card {
+          flex: 1;
+          margin: 10px;
+        }
+      }
+}
+

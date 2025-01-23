@@ -1,0 +1,60 @@
+.user-manangement-container {
+    padding: 20px;
+    background-color: #f5f7fa;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  
+    .user-management-wrapper {
+      display: flex;
+      flex-direction: column;
+
+  
+      .um-row-1,
+      .um-row-2,
+      .um-row-3 {
+        background-color: #ffffff;
+        padding: 20px;
+        // border-radius: 10px;
+
+  
+        .um-row-wrapper,
+        .um-row-2-wrapper,
+        .um-row-3-wrapper {
+          display: flex;
+          flex-wrap: wrap;
+          gap: 15px;
+        }
+      }
+  
+      .um-row-1 {
+        .um-row-wrapper {
+          justify-content: space-between;
+  
+          .inline-service-card {
+            flex: 1;
+            margin: 10px;
+            min-width: 250px;
+            max-width: 300px;
+          }
+        }
+      }
+  
+      .um-row-2 {
+        .um-row-2-wrapper {
+            display:flex ;
+        }
+      }
+  
+      .um-row-3 {
+        .um-row-3-wrapper {
+          overflow-x: auto;
+  
+          .user-list-table-container {
+            width: 100%;
+          }
+        }
+      }
+    }
+  }
+  

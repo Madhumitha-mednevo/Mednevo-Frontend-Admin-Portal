@@ -1,0 +1,100 @@
+.home-page-container {
+    display: flex;
+    flex-direction: column;
+    padding: 10px 20px;
+    background-color: #f9f9f9; // Example background color
+  
+    .home-page-wrapper {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+  
+      .home-col-1 {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+  
+        .count-cards-container {
+            display: grid;
+       grid-template-columns: repeat(2,1fr);
+          gap: 20px;
+  
+          .count-cards-individual-container {
+            background-color: white;
+            border-radius: 26px;
+            padding: 20px;
+  
+            h2 {
+              margin-bottom: 15px;
+              color: #232C2B;
+              font-family: Manrope;
+              font-size: 16px;
+              font-style: normal;
+              font-weight: 700;
+              line-height: normal;
+            }
+  
+            .cards-wrapper {
+              display: flex;
+              justify-content: space-between;
+              gap: 15px;
+  
+              .card-container {
+                flex: 1;
+                background-color: #f4f4f4;
+                border-radius: 8px;
+                padding: 10px;
+                box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  
+                .card-wrapper {
+                  p {
+                    // margin: 5px 0;
+  
+                    &:first-child {
+                      font-weight: bold;
+                      color: #555;
+                      margin-bottom: 10px;
+                    }
+  
+                    &:last-child {
+                      font-size: 1.2rem;
+                      color: #333;
+                    }
+                  }
+                }
+              }
+            }
+  
+            .row-1, .row-2 {
+              display: flex;
+              justify-content: space-between;
+              align-items: center;
+  
+              p {
+                font-size: 1.5rem;
+                color: #333;
+              }
+            }
+          }
+        }
+  
+        .trend-graph-conatiner {
+          background-color: #ffffff;
+        //   padding: 20px;
+          border-radius: 26px;
+        //   box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+      }
+  
+      .home-col-2 {
+        flex: 1;
+  
+        .row-wrapper {
+         
+          border-radius: 8px;
+        }
+      }
+    }
+  }
+  
