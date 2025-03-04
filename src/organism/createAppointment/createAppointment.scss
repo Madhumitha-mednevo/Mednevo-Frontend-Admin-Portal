@@ -1,0 +1,128 @@
+.create-app-container {
+//   padding: 20px;
+  background-color: #f9f9f9;
+
+  .create-app-wrapper {
+    //   max-width: 800px;
+    margin: auto;
+    padding: 20px;
+    border-radius: 26px;
+    // box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  }
+
+  .stepper-wrapper {
+    margin-bottom: 20px;
+    background: white;
+    padding: 20px;
+    border-radius: 26px;
+  }
+
+  .patient-list-container {
+    background: white;
+    padding: 20px 20px 30px 20px;
+    border-radius: 26px;
+    .title-section {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 10px;
+
+      h2 {
+        color: #232c2b;
+        font-family: Manrope;
+        font-size: 20px;
+        font-style: normal;
+        font-weight: 600;
+        line-height: normal;
+      }
+
+      .input-wrp {
+        position: relative;
+
+        input {
+          padding: 8px 30px;
+          border-radius: 24px;
+          border: 2px solid #b8b8b8;
+        }
+
+        .search-icon {
+          position: absolute;
+          right: 10px;
+          top: 50%;
+          transform: translateY(-50%);
+        }
+      }
+    }
+
+    .table-section {
+      table {
+        width: 100%;
+        border-collapse: collapse;
+
+        th,
+        td {
+          padding: 10px;
+          text-align: left;
+          border-bottom: 1px solid #ddd;
+          
+        }
+
+        .user-info-wrapper {
+          display: flex;
+          align-items: center;
+          color: #232C2B;
+font-family: Manrope;
+font-size: 16px;
+font-style: normal;
+font-weight: 600;
+line-height: normal;
+
+          img {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            margin-right: 10px;
+          }
+        }
+
+        .action-btn-wrapper{
+            display: flex;
+            gap: 10px;
+            .select-btn {
+                padding: 5px 12px;
+                border-radius: 40px;
+                background: #0fc0ed;
+                color: white;
+                border: none;
+                cursor: pointer;
+      
+                &:hover {
+                  background-color: #0056b3;
+                }
+              }
+      
+              .view-btn{
+                  padding: 5px 12px;
+                  border-radius: 40px;
+                  border: 1px solid rgb(192, 190, 190);
+                  color: white;
+                  border: none;
+                  cursor: pointer;
+                  color: #0FC0ED;
+font-family: Manrope;
+font-size: 16px;
+font-style: normal;
+font-weight: 500;
+line-height: normal;
+        
+                  &:hover {
+                    background-color: #0056b3;
+                  }
+              }
+        }
+
+       
+      }
+    }
+  }
+}

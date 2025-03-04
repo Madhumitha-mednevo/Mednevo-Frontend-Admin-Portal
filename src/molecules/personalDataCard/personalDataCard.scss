@@ -1,0 +1,85 @@
+@import '../../Style/mixins';
+
+.info-section-container{
+  
+    border-radius: 25px;
+    padding:0 16px;
+    .info-section {
+      // margin-top: 20px;
+      // 
+     
+      
+  
+      .sub-title-section {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 12px;
+  
+        h2 {
+          margin: 0;
+          font-size: 16px;
+          font-weight: bold;
+        }
+  
+        .edit-info-btn {
+          display: flex;
+          align-items: center;
+          font-size: 14px;
+          color: #0fc0ed;
+          cursor: pointer;
+          svg {
+            margin-left: 4px;
+            width: 14px;
+            height: 14px;
+            fill: #0fc0ed;
+          }
+  
+          &:hover {
+            color: #0a99ba;
+  
+            svg {
+              fill: #0a99ba;
+            }
+          }
+        }
+      }
+  
+      .info-wrapper {
+        display: flex;
+        justify-content: space-between;
+        margin-bottom: 12px;
+
+        @include respond-to("mobile"){
+          flex-direction: column;
+          margin-bottom: 0;
+        }
+  
+        .info-content {
+          flex: 1;
+          margin-right: 16px;
+
+          @include respond-to("mobile"){
+            margin-top: 10px;
+            margin-bottom: 10px;
+          }
+  
+          h3 {
+            margin: 0;
+            font-size: 14px;
+            font-weight: bold;
+          }
+  
+          p {
+            margin: 4px 0 0;
+            font-size: 12px;
+            color: #6d6d6d;
+          }
+        }
+  
+        &:last-child {
+          margin-right: 0;
+        }
+      }
+    }
+  }

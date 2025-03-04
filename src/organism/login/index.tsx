@@ -7,8 +7,6 @@ import loginImageone from "../.../../../Assets/images/login/doctor-login-img-1.p
 import loginImagetwo from "../.../../../Assets/images/login/docotor-login-img-2.png";
 import googleSso from '../../Assets/images/login/google-sso.png';
 import facebookSso from '../../Assets/images/login/facebook-sso.png';
-// import { REGEX_CONSTANT } from "../../utils/common/constant";
-// import { useLoginMutation } from "../../redux/services";
 import { Link, useLocation, useNavigate, useParams } from "react-router-dom";
 import brandLogo from "../../Assets/images/home/truvita-logo.png";
 import { useLoginMutation } from "../../redux/services";
@@ -20,8 +18,7 @@ export const Login: React.FC = () => {
 
   // Extract query parameters
   const queryParams = new URLSearchParams(location.search);
-  const role = queryParams.get("role"); // 'superAdmin'
-  console.log("oooooooooooo",role);
+  const role = queryParams.get("role"); 
 
   const [formData, setFormData] = useState({
     userName: "",

@@ -1,0 +1,168 @@
+.sub-mng-container {
+  .sub-mng-wrapper {
+    padding: 0 20px;
+    .sub-mng-row-1 {
+      display: flex;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      .cards-conatiner {
+        border-radius: 24px;
+        background: #fff;
+        padding: 20px;
+        h2 {
+          color: #232c2b;
+          font-family: Manrope;
+          font-size: 20px;
+          font-style: normal;
+          font-weight: 600;
+          line-height: normal;
+          margin-bottom: 12px;
+        }
+
+        .user-card-container-wrapper {
+          display: flex;
+          gap: 10px;
+          .user-card-container {
+            flex: 1;
+            font-family: Manrope;
+            font-size: 14px;
+            font-style: normal;
+            font-weight: 500;
+            line-height: normal;
+            border-radius: 16px;
+            &.card-1 {
+              color: #0fc0ed;
+              background: rgba(15, 192, 237, 0.08);
+            }
+
+            &.card-2 {
+              color: rgba(35, 44, 43, 0.5);
+              background: rgba(35, 44, 43, 0.08);
+            }
+
+            .use-card-wrapper {
+              .card-content {
+                padding: 16px;
+                p:nth-child(1) {
+                  margin-bottom: 40px;
+                }
+                p {
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+
+    .sub-mng-row-2 {
+      .planes-title {
+        color: #232c2b;
+        font-family: Manrope;
+        font-size: 20px;
+        font-style: normal;
+        font-weight: 600;
+        line-height: normal;
+        margin-top: 20px;
+        margin-bottom: 20px;
+      }
+
+      .plane-cards-container {
+        .panels-cards-wrapper {
+          display: flex;
+          max-width: 60%;
+          gap: 20px;
+          .panel-card {
+            border-radius: 24px;
+            background: rgba(15, 192, 237, 0.2);
+            padding: 20px;
+            flex: 1;
+            .panel-card-wrapper {
+              display: flex;
+              justify-content: space-between;
+              flex-direction: column;
+              height: 100%;
+              .panel-card-content {
+                height: 100%;
+                .edit-section {
+                  display: flex;
+                  justify-content: center;
+                  flex-direction: column;
+                  align-items: center;
+                  align-items: center;
+                }
+                .title-section {
+                  .title-content {
+                    color: #0fc0ed;
+                    font-family: Manrope;
+                    font-size: 20px;
+                    font-style: normal;
+                    font-weight: 600;
+                    line-height: normal;
+                  }
+                }
+
+                .benifits-list {
+                  ul {
+                    &:nth-last-child(n) {
+                      margin-bottom: 20px;
+                    }
+                    li {
+                      display: flex;
+                      color: rgba(35, 44, 43, 0.9);
+                      font-family: Manrope;
+                      font-size: 12px;
+                      font-style: normal;
+                      font-weight: 500;
+                      line-height: normal;
+                      margin-top: 20px;
+                      gap: 10px;
+                      svg {
+                      }
+                    }
+                  }
+                }
+              }
+              .btn-section {
+                border-radius: 40px;
+                background: #fff;
+                text-align: center;
+                padding: 9px;
+                a {
+                }
+              }
+            }
+          }
+
+          .spl-panel-card {
+            .panel-card-content {
+              height: 100%;
+              display: flex;
+              justify-content: center;
+              flex-direction: column;
+              align-items: center;
+              align-items: center;
+              .edit-section {
+                color: #017a99;
+                font-family: Manrope;
+                font-size: 20px;
+                font-style: normal;
+                font-weight: 500;
+                line-height: normal;
+                a {
+
+                  svg {
+                    width: 60px;
+                    height: 60px;
+                    flex-shrink: 0;
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

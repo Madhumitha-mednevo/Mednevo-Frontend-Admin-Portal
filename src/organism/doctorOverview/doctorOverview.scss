@@ -1,0 +1,203 @@
+@import '../../Style/mixins';
+
+.doctor-overview-conatiner{
+    padding:0 20px;
+    .doctor-verview-wrapper{
+        display: flex;
+        background-color: white;
+        padding:20px;
+        border-radius: 26px;
+        gap: 20px;
+
+        .app-row-1-col-1 {
+            flex: 0.7;
+            .patient-info {
+              display: flex;
+              flex-direction: column;
+              gap: 10px;
+        
+              .image-wrapper {
+                display: flex;
+                justify-content: center;
+                img {
+                  border-radius: 50%;
+                  width: 80px;
+                  height: 80px;
+                  object-fit: cover;
+                }
+              }
+        
+              .info-content {
+                text-align: center;
+                :nth-child(1) {
+                  color: #232c2b;
+                  text-align: center;
+                  font-family: Manrope;
+                  font-size: 20px;
+                  font-style: normal;
+                  font-weight: 500;
+                }
+                :nth-child(2) {
+                  color: #017a99;
+                  text-align: center;
+                  font-family: Manrope;
+                  font-size: 16px;
+                  font-style: normal;
+                  font-weight: 500;
+                }
+                :nth-child(3) {
+                    color: rgba(35, 44, 43, 0.5);
+                    text-align: center;
+                    font-family: Manrope;
+                    font-size: 12px;
+                    font-style: normal;
+                    font-weight: 500;
+                  }
+                :nth-child(4) {
+                  display: flex;
+                  justify-content: center;
+                  color: rgba(35, 44, 43, 0.5);
+                  text-align: center;
+                  font-family: Manrope;
+                  font-size: 12px;
+                  font-style: normal;
+                  font-weight: 500;
+                }
+                p {
+                  margin: 0;
+                  font-size: 14px;
+                  color: #555;
+                }
+        
+                span {
+                  margin-right: 2px;
+                }
+              }
+        
+              .tier-type {
+                width: 50%;
+                margin: 0 auto;
+                padding: 5px 10px;
+                text-align: center;
+                color: #017a99;
+                font-family: Manrope;
+                font-size: 12px;
+                font-style: normal;
+                font-weight: 500;
+                line-height: normal;
+                border-radius: 24px;
+                background: rgba(15, 192, 237, 0.12);
+              }
+        
+              .icon-container {
+                display: flex;
+                justify-content: center;
+                margin-top: 25px;
+                gap: 10px;
+        
+                .icon-wrapper {
+                  display: flex;
+                  align-items: center;
+                  justify-content: center;
+                  border-radius: 50%;
+                  cursor: pointer;
+                  padding: 12px;
+                  border: 1px solid rgb(219, 217, 217);
+        
+                  svg {
+                    width: 24px;
+                    height: 24px;
+                    color: #0077b6;
+                  }
+                }
+              }
+            }
+          }
+
+          .info-section-container{
+            background-color: #f9f9f9;
+            box-shadow: 0 1px 5px rgba(0, 0, 0, 0.1);
+            border-radius: 25px;
+            padding: 16px;
+            flex: 1;
+            .info-section {
+              // margin-top: 20px;
+              // 
+             
+              
+          
+              .sub-title-section {
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                margin-bottom: 12px;
+          
+                h2 {
+                  margin: 0;
+                  font-size: 16px;
+                  font-weight: bold;
+                }
+          
+                .edit-info-btn {
+                  display: flex;
+                  align-items: center;
+                  font-size: 14px;
+                  color: #0fc0ed;
+                  cursor: pointer;
+                  svg {
+                    margin-left: 4px;
+                    width: 14px;
+                    height: 14px;
+                    fill: #0fc0ed;
+                  }
+          
+                  &:hover {
+                    color: #0a99ba;
+          
+                    svg {
+                      fill: #0a99ba;
+                    }
+                  }
+                }
+              }
+          
+              .info-wrapper {
+                display: flex;
+                justify-content: space-between;
+                margin-bottom: 12px;
+      
+                @include respond-to("mobile"){
+                  flex-direction: column;
+                  margin-bottom: 0;
+                }
+          
+                .info-content {
+                  flex: 1;
+                  margin-right: 16px;
+      
+                  @include respond-to("mobile"){
+                    margin-top: 10px;
+                    margin-bottom: 10px;
+                  }
+          
+                  h3 {
+                    margin: 0;
+                    font-size: 14px;
+                    font-weight: bold;
+                  }
+          
+                  p {
+                    margin: 4px 0 0;
+                    font-size: 12px;
+                    color: #6d6d6d;
+                  }
+                }
+          
+                &:last-child {
+                  margin-right: 0;
+                }
+              }
+            }
+          }
+    }
+}

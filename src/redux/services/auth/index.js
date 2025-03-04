@@ -2,8 +2,6 @@ import { createApi, fetchBaseQuery } from "@reduxjs/toolkit/query/react";
 import { config } from "../../../config";
 import { Login } from "../../../organism";
 import { setAuth } from "../../slices/auth";
-// import { setAuth } from '../../slices/auth';
-// import { LocalStorageKeys } from '../../../utils/common/constant';
 
 export const AuthAPI = createApi({
   reducerPath: "authAPI",

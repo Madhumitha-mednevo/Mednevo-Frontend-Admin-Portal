@@ -4,5 +4,3 @@ export const config = {
     }
 };
 
-
-console.log("api base url",config.baseUrl.BaseUrl)

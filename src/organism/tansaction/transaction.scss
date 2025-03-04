@@ -1,0 +1,90 @@
+.transaction-container {
+    padding: 0 20px;
+  .transaction-wrapper {
+background-color: white;
+padding: 20px;
+border-radius: 26px;
+    .billing-service-cards-container {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+      margin-bottom: 20px;
+      .billing-service-card {
+        border-radius: 16px;
+        background: rgba(15, 192, 237, 0.12);
+        padding: 24px;
+        .billing-service-card-wrapper {
+          display: flex;
+          justify-content: space-between;
+          color: #017a99;
+          font-family: Manrope;
+          font-size: 16px;
+          font-style: normal;
+          font-weight: 600;
+          line-height: normal;
+          .col-1 {
+          }
+          .col-2 {
+          }
+        }
+      }
+    }
+
+    .transaction-list-container {
+      .transaction-list-wrapper {
+        .title-wrapper {
+          display: flex;
+          align-items: center;
+          gap: 20px;
+          margin-bottom: 16px;
+
+          h2 {
+            color: #232c2b;
+            font-family: Manrope;
+            font-size: 24px;
+            font-style: normal;
+            font-weight: 600;
+            line-height: normal;
+          }
+        }
+        .btn-wrapper {
+          ul {
+            display: flex;
+            gap: 10px;
+            li {
+              button {
+                border-radius: 24px;
+                border: 1px solid rgba(35, 44, 43, 0.12);
+                background: #fff;
+                color: #017a99;
+                font-size: 16px;
+                font-style: normal;
+                font-weight: 600;
+                line-height: normal;
+                padding: 8px 12px;
+              }
+            }
+          }
+        }
+      }
+    }
+
+    .transaction-list-wrapper{
+        .table-section{
+            td,th{
+                text-align: center;
+            }
+            .user-info-wrapper{
+                display: flex;
+                align-items: center;
+                gap: 20px;
+                img{
+                    width: 50px;
+                    height: 50px;
+                    border-radius: 50%;
+                }
+            }
+        }
+    }
+  }
+}

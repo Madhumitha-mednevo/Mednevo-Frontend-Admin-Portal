@@ -6,7 +6,7 @@ import {
   InputLabel,
   OutlinedInput,
 } from "@mui/material";
-import { AiFillEye, AiFillEyeInvisible } from "react-icons/ai";
+import { Visibility, VisibilityOff } from "@mui/icons-material";
 import './input.scss'; // Import your styles
 
 interface InputProps {
@@ -70,7 +70,7 @@ export const Input: React.FC<InputProps> = ({
           type === "password" && (
             <InputAdornment position="end">
               <IconButton onClick={togglePasswordVisibility} edge="end">
-                {showPassword ? <AiFillEyeInvisible /> : <AiFillEye />}
+              {showPassword ? <VisibilityOff /> : <Visibility />}
               </IconButton>
             </InputAdornment>
           )

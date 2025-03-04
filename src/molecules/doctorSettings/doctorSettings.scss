@@ -1,0 +1,77 @@
+.doctor-settings-container {
+  // padding: 20px;
+  // background-color: #f8f9fa;
+
+  .doctor-settings-wrapper {
+    max-width: 800px;
+    //   margin: auto;
+    background: #fff;
+    //   padding: 20px;
+    border-radius: 8px;
+    //   box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+
+    h2 {
+      font-size: 24px;
+      margin-bottom: 20px;
+      font-weight: 600;
+    }
+
+    .sub-switcher-btn-wrapper {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 20px;
+
+      .custom-btn {
+        padding: 10px 15px;
+        border: none;
+        cursor: pointer;
+        border-radius: 26px;
+        font-size: 16px;
+        transition: background 0.3s;
+        color: rgba(35, 44, 43, 0.5);
+        font-family: Manrope;
+        font-size: 14px;
+        font-style: normal;
+        font-weight: 600;
+        line-height: normal;
+
+        &.active {
+          border-radius: 24px;
+          background: rgba(15, 192, 237, 0.12);
+          color: #0fc0ed;
+          font-family: Manrope;
+          font-size: 14px;
+          font-style: normal;
+          font-weight: 600;
+          line-height: normal;
+        }
+      }
+    }
+
+    .comission-setting-container {
+      h2 {
+        font-size: 20px;
+        margin-bottom: 15px;
+        font-weight: 600;
+      }
+
+      .form-content {
+        margin-bottom: 20px;
+
+        h3 {
+          font-size: 18px;
+          margin-bottom: 10px;
+          font-weight: 600;
+        }
+
+        .form-content-wrapper {
+          margin-bottom: 10px;
+          p {
+            margin-bottom: 5px;
+            font-size: 14px;
+          }
+        }
+      }
+    }
+  }
+}

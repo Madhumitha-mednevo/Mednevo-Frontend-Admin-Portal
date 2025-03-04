@@ -1,0 +1,77 @@
+
+.table-section {
+    overflow-x: auto;
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+
+      thead {
+        tr {
+          background: #0fc0ed;
+          color: #fff;
+          border-radius: 25px;
+
+          th {
+            padding: 10px;
+            text-align: left;
+            font-weight: bold;
+            font-size: 0.95rem;
+          }
+        }
+      }
+
+      tbody {
+        tr {
+          .doctor-info{
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            img{
+              width: 60px;
+              height: 60px;
+              border-radius: 50%;
+            }
+          }
+         
+          border-bottom: 1px solid #eaeaea;
+
+          &:hover {
+            background-color: #f1f1f1;
+          }
+
+          td {
+            padding: 10px;
+            font-size: 0.9rem;
+            color: #555;
+
+            .user-type {
+              padding: 5px 10px;
+              background-color: #eef;
+              border-radius: 5px;
+              display: inline-block;
+              font-size: 0.8rem;
+              color: #333;
+            }
+
+            .status-styling {
+              padding: 5px 10px;
+              border-radius: 5px;
+              text-transform: capitalize;
+
+              &.active {
+                background-color: #d4edda;
+                color: #155724;
+              }
+
+              &.inactive {
+                background-color: #f8d7da;
+                color: #721c24;
+              }
+            }
+          }
+        }
+      }
+    }
+  }

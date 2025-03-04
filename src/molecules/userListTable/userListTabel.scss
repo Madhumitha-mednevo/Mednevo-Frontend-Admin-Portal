@@ -1,0 +1,139 @@
+.user-list-table-container {
+  padding: 0 20px 0 20px;
+  background-color: #f9f9f9;
+  border-radius: 26px;
+
+  .user-list-table-wrapper {
+    background: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+
+    .title-section {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 10px;
+
+      .title {
+        font-size: 1.2rem;
+        font-weight: 600;
+        color: #333;
+      }
+
+      .filter-list-btn-list {
+        display: flex;
+        align-items: center;
+        gap: 20px;
+        ul {
+          display: flex;
+          list-style: none;
+          gap: 15px;
+          margin: 0;
+          padding: 0;
+
+          .filter-btn {
+            cursor: pointer;
+            padding: 10px 15px;
+            border-radius: 5px;
+            background-color: #f3f3f3;
+            transition: all 0.2s ease-in-out;
+            font-size: 0.9rem;
+
+            &:hover {
+              background-color: #bddbfb;
+              color: #fff;
+            }
+
+            &.active {
+              background-color: #007bff;
+              color: #fff;
+              font-weight: bold;
+              border: 1px solid #0056b3;
+            }
+          }
+        }
+      }
+
+      .add-btn {
+        border-radius: 24px;
+        background: #0fc0ed;
+        color: #fff;
+        padding: 10px 20px;
+        border: none;
+        font-size: 1rem;
+        cursor: pointer;
+        transition: all 0.3s ease-in-out;
+
+        &:hover {
+          background-color: #0056b3;
+        }
+      }
+    }
+
+    .table-section {
+      overflow-x: auto;
+
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 10px;
+
+        thead {
+          tr {
+            background: #0fc0ed;
+            color: #fff;
+            border-radius: 25px;
+            th {
+              padding: 10px;
+              text-align: left;
+              font-weight: bold;
+              font-size: 0.95rem;
+            }
+          }
+        }
+
+        tbody {
+          tr {
+            border-bottom: 1px solid #eaeaea;
+
+            &:hover {
+              background-color: #f1f1f1;
+            }
+
+            td {
+              padding: 10px;
+              font-size: 0.9rem;
+              color: #555;
+
+              .user-type {
+                padding: 5px 10px;
+                background-color: #eef;
+                border-radius: 5px;
+                display: inline-block;
+                font-size: 0.8rem;
+                color: #333;
+              }
+
+              .status-styling {
+                padding: 5px 10px;
+                border-radius: 5px;
+                text-transform: capitalize;
+
+                &.active {
+                  background-color: #d4edda;
+                  color: #155724;
+                }
+
+                &.inactive {
+                  background-color: #f8d7da;
+                  color: #721c24;
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

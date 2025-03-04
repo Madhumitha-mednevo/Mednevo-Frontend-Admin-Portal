@@ -10,8 +10,12 @@ import {
 } from "../../common/svgIcons";
 import { UserCount, UserListTabel } from "../../molecules";
 import './userMangeMent.scss'
+import { useUserListQuery } from "../../redux/services/userManagement";
 
 export const UserManagement = () => {
+
+  const {data:userDataList} = useUserListQuery("patient");
+  
   const inlineCardData = [
     {
       serviceIcon: <Doctor />,
@@ -35,31 +39,16 @@ export const UserManagement = () => {
   return (
     <div className="user-manangement-container">
       <div className="user-management-wrapper">
-        <div className="um-row-1">
-          <div className="um-row-wrapper">
-            {inlineCardData.map((data) => {
-              return (
-                <InlineServiceCard
-                  key={data.serviceName}
-                  serviceIcon={data.serviceIcon}
-                  rightArrowIcon={data.rightArrowIcon}
-                  serviceName={data.serviceName}
-                  to={data.to}
-                />
-              );
-            })}
-          </div>
-        </div>
 
-        <div className="um-row-2">
-          <div className="um-row-2-wrapper">
+        <div className="um-row-1">
+          <div className="um-row-1-wrapper">
             <UserCount />
           </div>
         </div>
 
         <div className="um-row-3">
           <div className="um-row-3-wrapper">
-            <UserListTabel/>
+            <UserListTabel userList={userDataList}/>
           </div>
         </div>
       </div>

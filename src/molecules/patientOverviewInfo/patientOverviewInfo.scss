@@ -1,0 +1,99 @@
+@import "../../style/mixins";
+
+.patient-overview-info-container {
+  .patient-overview-info-wrapper {
+    .patient-overview-info-content {
+      padding: 15px;
+
+      @include respond-to("mobile") {
+        background-color: white;
+      }
+      .info-card {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+
+        .image-wrapper img {
+          width: 100px;
+          height: 100px;
+          border-radius: 50%;
+        }
+
+        .patient-personal-info p {
+          margin: 0;
+          text-align: center;
+          &:first-child {
+            padding-top: 12px;
+            font-weight: bold;
+          }
+          &:last-child {
+            color: #888;
+          }
+        }
+      }
+      .tier-type-wrapper {
+        margin-top: 8px;
+        margin-bottom: 20px;
+
+        @include respond-to("mobile") {
+          width: 50%;
+          margin: 8px auto 20px;
+        }
+      }
+      .tier-type-wrapper p {
+        padding: 8px 20px;
+        border-radius: 24px;
+        background: rgba(15, 192, 237, 0.12);
+        display: flex;
+        justify-content: center;
+      }
+
+      .btn-wrapper-container {
+        .btn-row-1 {
+          display: flex;
+          .btn-wrapper {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            border-radius: 24px;
+            border: 1px solid rgba(35, 44, 43, 0.12);
+            background: #fff;
+            min-width: 50%;
+            font-family: Manrope;
+            font-size: 14px;
+            font-style: normal;
+            font-weight: 500;
+            line-height: normal;
+            color: #000;
+            padding: 9px;
+            margin-bottom: 10px;
+    
+            &:nth-child(1) {
+              background: #fff;
+            }
+    
+            &:nth-child(2) {
+              background: #fff;
+            }
+          }
+        }
+    
+        .btn-wrapper {
+          border-radius: 24px;
+          background: #0fc0ed;
+          color: #fff;
+          font-family: Manrope;
+          font-size: 14px;
+          font-style: normal;
+          font-weight: 500;
+          line-height: normal;
+          width: 100%;
+          padding: 9px;
+        }
+      }
+    }
+  }
+}
+
+  

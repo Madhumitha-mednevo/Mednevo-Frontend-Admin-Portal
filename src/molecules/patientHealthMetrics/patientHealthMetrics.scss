@@ -1,0 +1,135 @@
+@import '../../Style/mixins';
+
+.patient-health-info-container {
+    flex: 1;
+    // margin-top: 20px;
+
+    .title-section {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+
+      p {
+        margin: 0;
+        font-weight: bold;
+      }
+
+      a {
+        color: #007bff;
+        text-decoration: none;
+        &:hover {
+          text-decoration: underline;
+        }
+      }
+    }
+
+    .health-monitor-info-cards {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+
+      .health-card {
+        border: 1px solid rgb(195, 192, 192);
+        border-radius: 24px;
+        padding: 20px;
+
+        &:nth-child(1) {
+          p {
+            color: #8c53c4;
+            font-family: Manrope;
+            font-size: 32px;
+            font-style: normal;
+            font-weight: 400;
+            line-height: normal;
+          }
+        }
+        &:nth-child(2) {
+          p {
+            color: #E33629;
+            font-family: Manrope;
+            font-size: 32px;
+            font-style: normal;
+            font-weight: 400;
+            line-height: normal;
+          }
+        }
+        &:nth-child(3) {
+          p {
+            color: #F8BD00;
+            font-family: Manrope;
+            font-size: 32px;
+            font-style: normal;
+            font-weight: 400;
+            line-height: normal;
+          }
+        }
+        &:nth-child(4) {
+          p {
+            color: #3375D8;
+            font-family: Manrope;
+            font-size: 32px;
+            font-style: normal;
+            font-weight: 400;
+            line-height: normal;
+          }
+        }
+
+        @include respond-to("mobile") {
+          padding: 10px;
+          background: white;
+        }
+        .title-section {
+          display: flex;
+        }
+        .icon-wrapper {
+          background: rgba(15, 192, 237, 0.12);
+          padding: 8px;
+          border-radius: 24px;
+        }
+        p {
+          margin-top: 10px;
+          font-family: Manrope;
+          font-size: 32px;
+          font-style: normal;
+          font-weight: 500;
+          line-height: normal;
+        }
+      }
+
+      .heart-rate-card,
+      .blood-pressure-card,
+      .temprature-card,
+      .oxygen-level-card {
+        flex: 1;
+        background: #f9f9f9;
+        padding: 15px;
+        border-radius: 10px;
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+
+        .heart-rate-card-wrapper,
+        .blood-pressure-card-wrapper,
+        .temprature-card-wrapper,
+        .oxygen-level-card-wrapper {
+          .row-1 {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+
+            svg {
+              width: 20px;
+              height: 20px;
+            }
+            span {
+              font-weight: bold;
+            }
+          }
+          .row-2 {
+            margin-top: 10px;
+            font-size: 18px;
+            font-weight: bold;
+          }
+        }
+      }
+    }
+  }

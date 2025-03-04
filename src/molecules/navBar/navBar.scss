@@ -1,4 +1,4 @@
-@import '../../style/mixins';
+@import "../../style/mixins";
 
 .nav-bar-container {
   height: 100vh;
@@ -6,7 +6,8 @@
   box-shadow: rgba(123, 123, 123, 0.45) 25px 0px 20px -20px;
   border-radius: 45px;
   position: relative;
-  transition: width 0.6s ease-in-out, transform 0.6s ease-in-out, opacity 0.6s ease-in-out, backdrop-filter 0.6s ease-in-out;
+  transition: width 0.6s ease-in-out, transform 0.6s ease-in-out,
+    opacity 0.6s ease-in-out, backdrop-filter 0.6s ease-in-out;
 
   &.collapsed {
     width: 90px;
@@ -21,9 +22,9 @@
     backdrop-filter: blur(10px);
   }
 
-  @include respond-to("mobile"){
+  @include respond-to("mobile") {
     display: none;
- }
+  }
 
   .animating-hidder-wrapper {
     overflow: hidden;
@@ -52,35 +53,56 @@
         gap: 30px;
 
         li {
-         
           .logo-wrapper {
             transition: background-color 0.6s ease, padding 0.4s ease;
             padding: 10px;
             display: flex;
-          
+        
             &.active {
               background-color: #e2e6e8;
               border-radius: 48px;
-                justify-content: center;
+              justify-content: center;
+        
+              .toggle-btn {
+                .btn-content-wrapper {
+                  span {
+                    color: #0db1db;
+                    font-family: Manrope;
+                    font-size: 16px;
+                    font-style: normal;
+                    font-weight: 600;
+                    line-height: normal;
+                  }
+                }
+              }
             }
-
+        
             .toggle-btn {
               transition: background-color 0.6s ease, transform 0.9s ease-in-out;
               display: flex;
               gap: 20px;
               font-size: 16px;
               font-weight: 500;
-
-              .btn-content-wrapper  {
+        
+              .btn-content-wrapper {
                 display: flex;
                 justify-content: space-between;
                 align-items: center;
                 gap: 10px;
+        
+                span {
+                  color: rgba(68, 84, 111, 0.5);
+                  font-family: Manrope;
+                  font-size: 16px;
+                  font-style: normal;
+                  font-weight: 500;
+                  line-height: normal;
+                }
               }
-
             }
           }
         }
+        
       }
     }
   }

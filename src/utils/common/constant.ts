@@ -285,7 +285,7 @@ const AllSideNavBars = [
   },
   {
     label: "User Management",
-    route: "",
+    route: "/userManagement",
     icon: {
       active: OneHeadActive ,
       inactive: OneHeadInActive 
@@ -294,7 +294,7 @@ const AllSideNavBars = [
   
   {
     label: "Doctor Management",
-    route: "",
+    route: "/doctorManagement",
     icon: {
     active: AppointmentsIconActive ,
       inactive: AppointmentsIconInactive 
@@ -302,7 +302,7 @@ const AllSideNavBars = [
   },
   {
     label: "Appointments",
-    route: '/inbox',
+    route: AppRoutes.appointmentManagement,
     icon: {
       active: HeadeWithClockActive ,
       inactive: HeadeWithClockInActive
@@ -310,7 +310,7 @@ const AllSideNavBars = [
   },
   {
     label: "Billings & Payments",
-    route: '/schedule',
+    route: AppRoutes.billingPayment,
     icon: {
       active: PaymentActive ,
       inactive: PaymentInActive 
@@ -319,7 +319,7 @@ const AllSideNavBars = [
 
   {
     label: "Subscriptions",
-    route: '/analytics',
+    route: AppRoutes.subscriptionManagement,
     icon: {
       active: SubScriptionActive ,
       inactive: SubScriptionInActive 
@@ -327,7 +327,7 @@ const AllSideNavBars = [
   },
   {
     label: "Medical Records",
-    route: '/settings',
+    route: AppRoutes.medicalRecord,
     icon: {
       active: MedicalRecordActive ,
       inactive: MedicalRecordInActive 

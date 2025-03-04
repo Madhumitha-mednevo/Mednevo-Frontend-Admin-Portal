@@ -1,73 +1,72 @@
 .user-count-data-cards-container {
-    padding: 20px;
-    width: 100%;
-    background-color: #f9f9f9;
-    border-radius: 26px;
-  
-    .user-count-data-cards-wrapper {
-      display: flex;
-      gap: 20px;
+  padding: 20px;
+  width: 100%;
+  border-radius: 26px;
 
-      .col-1{
-        flex: 2;
+  .user-count-data-cards-wrapper {
+    display: flex;
+    gap: 20px;
+
+    .col-1 {
+      flex: 2;
+    }
+
+    .col-1 {
+      .user-count-cards {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
       }
 
-      .col-2{
-        flex: 1;
+      h2 {
+        font-size: 1.2rem;
+        font-weight: 600;
+        color: #333;
+        margin-bottom: 15px;
       }
-  
-      .col-1, .col-2{
-        
-        .user-count-cards {
-            display: grid;
-            grid-template-columns: repeat(4,1fr);
-            gap: 20px;
-          }
-          
-        h2 {
-            font-size: 1.2rem;
-            font-weight: 600;
-            color: #333;
-            margin-bottom: 15px;
-          }
-    
-          .user-count-card-container {
-            background-color: #ffffff;
-            border-radius: 10px;
-            box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
-            padding: 20px;
-    
-            .user-card-wrapper {
-            
-    
-              .card-title {
-                h2 {
-                  font-size: 1rem;
-                  color: #007bff;
-                  margin: 0;
-                }
-              }
-    
-              .card-count {
-                p {
-                  font-size: 1.5rem;
-                  font-weight: bold;
-                  color: #333;
-                  margin: 0;
-                }
-              }
+
+      .user-count-card-container {
+        background-color: #ffffff;
+        border-radius: 10px;
+        box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+        padding: 20px;
+
+        .user-card-wrapper {
+          .card-title {
+            display: flex;
+            align-items: center;
+            margin-bottom: 26px;
+
+            .logo-wrapper {
+              border-radius: 12px;
+              background: rgba(15, 192, 237, 0.12);
+              padding: 12px;
+            }
+            h2 {
+              color: #232C2B;
+              font-family: Manrope;
+              font-size: 20px;
+              font-style: normal;
+              font-weight: 600;
+              line-height: normal;
+              margin: 0;
+              margin-left: 10px;
             }
           }
-      }
 
-      .col-2{
-        .user-count-cards {
-            display: grid;
-            grid-template-columns: repeat(2,1fr);
-            gap: 20px;
+          .card-count {
+            p {
+              color: #0FC0ED;
+              font-family: Manrope;
+              font-size: 40px;
+              font-style: normal;
+              font-weight: 500;
+              line-height: normal;
+              margin: 0;
+            }
           }
+        }
       }
-     
     }
   }
-  
+}

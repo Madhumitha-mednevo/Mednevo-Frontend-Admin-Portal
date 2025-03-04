@@ -1,0 +1,122 @@
+.patient-list-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background-color: #f8f9fa;
+  
+    .patient-list-wrapper {
+      width: 100%;
+    //   max-width: 1200px;
+      background: #fff;
+      border-radius: 8px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+      padding: 20px;
+  
+      .table-section {
+        overflow-x: auto;
+  
+        table {
+          width: 100%;
+          border-collapse: collapse;
+          background: #fff;
+          border-radius: 8px;
+          overflow: hidden;
+  
+          thead {
+            background-color: #007bff;
+            color: white;
+  
+            th {
+              padding: 12px;
+              text-align: left;
+              font-weight: bold;
+              text-align: center;
+            }
+          }
+  
+          tbody {
+            tr {
+              transition: 0.3s;
+            //   text-align: center;
+  
+              &:hover {
+                background-color: #f1f1f1;
+              }
+  
+              td {
+                padding: 12px;
+                border-bottom: 1px solid #ddd;
+                vertical-align: middle;
+                text-align: center;
+  .chief-info-wrapper{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px
+  }
+                a {
+                  color: #007bff;
+                  text-decoration: none;
+                  font-weight: bold;
+                  margin-right: 10px;
+  
+                  &:hover {
+                    text-decoration: underline;
+                  }
+                }
+  
+                img {
+                  width: 40px;
+                  height: 40px;
+                  border-radius: 50%;
+                  object-fit: cover;
+                  margin-left: 8px;
+                }
+              }
+            }
+          }
+        }
+      }
+  
+      // Action Buttons
+      .action-btn-wrapper {
+        display: flex;
+        justify-content: center;
+        gap: 10px;
+  
+        .action-btn-view,
+        .action-btn-select {
+          padding: 8px 14px;
+          font-size: 14px;
+          font-weight: bold;
+          border: none;
+          border-radius: 4px;
+          cursor: pointer;
+          transition: 0.2s;
+        }
+  
+        .action-btn-view {
+            border-radius: 24px;
+            border: 2px solid rgba(25, 26, 26, 0.04);
+            background: #FFF;
+  
+          &:hover {
+            background: #218838;
+          }
+        }
+  
+        .action-btn-select {
+            border-radius: 24px;
+            border: 1px solid rgba(35, 44, 43, 0.04);
+            background: #0FC0ED;
+            color: white;
+  
+          &:hover {
+            background: #e0a800;
+          }
+        }
+      }
+    }
+  }
+  

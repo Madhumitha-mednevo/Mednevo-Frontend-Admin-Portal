@@ -1,0 +1,84 @@
+@import '../../style/mixins';
+
+.appointment-page-container {
+  .appointment-page-wrapper {
+  }
+
+  .appointment-service-section {
+    padding: 20px;
+    
+    @include respond-to("mobile") {
+      margin-top: 100px;
+    }
+
+    .appointment-btn-wrapper {
+      display: flex;
+      width: 100%;
+      gap: 20px;
+
+      @include respond-to("mobile"){
+        display: block;
+      }
+      .inline-service-card-container {
+        // background-color: rgba(15, 192, 237, 0.12);
+        border: 2px solid #9ce1f8; /* Highlight border */
+        padding: 20px;
+        border-radius: 25px;
+        flex: 1;
+        margin-bottom: 20px;
+
+        &.active {
+          background-color: #c1f1f8; /* Highlight background */
+        }
+        .template-wrapper {
+          .row-1 {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+
+            p {
+              color: #017a99;
+              font-family: Manrope;
+              font-size: 14px;
+              font-style: normal;
+              font-weight: 600;
+              line-height: normal;
+            }
+            .icon-wrapper {
+              svg {
+                width: 40px;
+                height: 40px;
+              }
+            }
+          }
+        }
+      }
+    }
+    .appointment-filters {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 20px;
+
+      .filter-button {
+        padding: 10px 20px;
+        font-size: 14px;
+        font-weight: 600;
+        color: #444;
+        background-color: #ffffff;
+        border-radius: 24px;
+        cursor: pointer;
+        transition: all 0.3s ease;
+
+        &:hover {
+          background-color: #f0f0f0;
+        }
+
+        &.active {
+          background-color: #0fc0ed;
+          color: #ffffff;
+          border-color: #007bff;
+        }
+      }
+    }
+  }
+}

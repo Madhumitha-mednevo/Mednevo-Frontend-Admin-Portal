@@ -1,0 +1,98 @@
+.doctor-verification-container {
+    padding: 20px;
+    background-color: #f9f9f9;
+    // min-height: 100vh;
+  
+    .doctor-verification-wrapper {
+    //   max-width: 900px;
+      margin: auto;
+      background: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  
+      h2 {
+        text-align: center;
+        margin-bottom: 20px;
+        font-size: 24px;
+        color: #333;
+      }
+  
+      .table-section {
+        overflow-x: auto;
+  
+        table {
+          width: 100%;
+          border-collapse: collapse;
+  
+          thead {
+            background: #007bff;
+            color: white;
+  
+            th {
+              padding: 10px;
+              text-align: left;
+            }
+          }
+  
+          tbody {
+            tr {
+              border-bottom: 1px solid #ddd;
+  
+              &:nth-child(even) {
+                background: #f2f2f2;
+              }
+  
+              td {
+                padding: 10px;
+                text-align: left;
+              }
+  
+              .user-info-wrapper {
+                display: flex;
+                align-items: center;
+                gap: 10px;
+  
+                img {
+                  width: 40px;
+                  height: 40px;
+                  border-radius: 50%;
+                }
+              }
+  
+              .action-btn-wrapper {
+                display: flex;
+                gap: 10px;
+  
+                button {
+                  border: none;
+                  cursor: pointer;
+                  padding: 5px 10px;
+                  border-radius: 5px;
+                  display: flex;
+                  align-items: center;
+                  justify-content: center;
+                }
+  
+                .approve-btn {
+                  background: #98d2f7;
+                  color: white;
+                }
+  
+                .cancel-btn {
+                //   background: #dc3545;
+                  color: white;
+                }
+  
+                .edit-btn {
+                  background: #bad7e1;
+                  color: black;
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+  
